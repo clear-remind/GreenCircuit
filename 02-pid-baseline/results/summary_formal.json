@@ -1,0 +1,1115 @@
+{
+  "run_id": "3cda3540dc71",
+  "mode": "formal",
+  "overall": {
+    "n_cases": 200,
+    "n_generations": 2000,
+    "passed_generations": 863,
+    "single_draw_pass_rate_pct": 43.15,
+    "cases_with_at_least_one_pass": 107,
+    "pass_at_k": {
+      "k": 10,
+      "rate_pct": 53.5
+    },
+    "pass_count_histogram": {
+      "0": 93,
+      "1": 7,
+      "2": 2,
+      "3": 4,
+      "4": 4,
+      "5": 6,
+      "6": 4,
+      "7": 6,
+      "8": 4,
+      "9": 4,
+      "10": 66
+    },
+    "parsed": 2000,
+    "finite": 1998,
+    "settled": 1992,
+    "overshoot_lt_15_pct": 952,
+    "steady_state_error_lt_1_pct": 1878,
+    "failure_reasons": {
+      "overshoot_limit": 1015,
+      "overshoot_limit,steady_state_error_limit": 26,
+      "steady_state_error_limit": 88,
+      "non_finite_response": 2,
+      "unsettled,overshoot_limit,steady_state_error_limit": 5,
+      "unsettled,steady_state_error_limit": 1
+    }
+  },
+  "by_plant_type": {
+    "first_order": {
+      "n_cases": 100,
+      "n_generations": 1000,
+      "passed_generations": 523,
+      "single_draw_pass_rate_pct": 52.3,
+      "cases_with_at_least_one_pass": 63,
+      "pass_at_k": {
+        "k": 10,
+        "rate_pct": 63.0
+      },
+      "pass_count_histogram": {
+        "0": 37,
+        "1": 3,
+        "3": 1,
+        "4": 3,
+        "5": 5,
+        "6": 3,
+        "7": 4,
+        "8": 1,
+        "9": 4,
+        "10": 39
+      },
+      "parsed": 1000,
+      "finite": 1000,
+      "settled": 996,
+      "overshoot_lt_15_pct": 558,
+      "steady_state_error_lt_1_pct": 943,
+      "failure_reasons": {
+        "overshoot_limit": 420,
+        "overshoot_limit,steady_state_error_limit": 19,
+        "steady_state_error_limit": 34,
+        "unsettled,overshoot_limit,steady_state_error_limit": 3,
+        "unsettled,steady_state_error_limit": 1
+      }
+    },
+    "second_order": {
+      "n_cases": 100,
+      "n_generations": 1000,
+      "passed_generations": 340,
+      "single_draw_pass_rate_pct": 34.0,
+      "cases_with_at_least_one_pass": 44,
+      "pass_at_k": {
+        "k": 10,
+        "rate_pct": 44.0
+      },
+      "pass_count_histogram": {
+        "0": 56,
+        "1": 4,
+        "2": 2,
+        "3": 3,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 3,
+        "10": 27
+      },
+      "parsed": 1000,
+      "finite": 998,
+      "settled": 996,
+      "overshoot_lt_15_pct": 394,
+      "steady_state_error_lt_1_pct": 935,
+      "failure_reasons": {
+        "overshoot_limit": 595,
+        "non_finite_response": 2,
+        "steady_state_error_limit": 54,
+        "overshoot_limit,steady_state_error_limit": 7,
+        "unsettled,overshoot_limit,steady_state_error_limit": 2
+      }
+    }
+  },
+  "per_case": [
+    {
+      "id": "sft-v1-line-011005",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-027141",
+      "plant_type": "second_order",
+      "passed_generations": 2
+    },
+    {
+      "id": "sft-v1-line-027792",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-011517",
+      "plant_type": "second_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-033944",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-035586",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-010602",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-020450",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-031563",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-006400",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-013353",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-034120",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-039179",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-016638",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-035192",
+      "plant_type": "first_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-008995",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-014740",
+      "plant_type": "first_order",
+      "passed_generations": 4
+    },
+    {
+      "id": "sft-v1-line-015306",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-023771",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-003251",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-028400",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-011746",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-000954",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-028906",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-002365",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-036852",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-023559",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-016353",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-035286",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-033607",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-031793",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-037406",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-009548",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-016337",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-029495",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-016507",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-016603",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-038258",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-019562",
+      "plant_type": "first_order",
+      "passed_generations": 3
+    },
+    {
+      "id": "sft-v1-line-034833",
+      "plant_type": "second_order",
+      "passed_generations": 7
+    },
+    {
+      "id": "sft-v1-line-014226",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-028443",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-039741",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-004718",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-023691",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-037307",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-017900",
+      "plant_type": "first_order",
+      "passed_generations": 4
+    },
+    {
+      "id": "sft-v1-line-026581",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-033484",
+      "plant_type": "first_order",
+      "passed_generations": 5
+    },
+    {
+      "id": "sft-v1-line-029316",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-010649",
+      "plant_type": "first_order",
+      "passed_generations": 4
+    },
+    {
+      "id": "sft-v1-line-018069",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-037300",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-019957",
+      "plant_type": "second_order",
+      "passed_generations": 8
+    },
+    {
+      "id": "sft-v1-line-016801",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-033546",
+      "plant_type": "second_order",
+      "passed_generations": 8
+    },
+    {
+      "id": "sft-v1-line-036535",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-030800",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-012659",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-003787",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-014781",
+      "plant_type": "first_order",
+      "passed_generations": 5
+    },
+    {
+      "id": "sft-v1-line-000533",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-003450",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-018121",
+      "plant_type": "second_order",
+      "passed_generations": 6
+    },
+    {
+      "id": "sft-v1-line-028688",
+      "plant_type": "first_order",
+      "passed_generations": 7
+    },
+    {
+      "id": "sft-v1-line-034032",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005469",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-004803",
+      "plant_type": "second_order",
+      "passed_generations": 5
+    },
+    {
+      "id": "sft-v1-line-035502",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-029626",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-021578",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-006118",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-009080",
+      "plant_type": "first_order",
+      "passed_generations": 8
+    },
+    {
+      "id": "sft-v1-line-029081",
+      "plant_type": "second_order",
+      "passed_generations": 7
+    },
+    {
+      "id": "sft-v1-line-011073",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-003580",
+      "plant_type": "second_order",
+      "passed_generations": 3
+    },
+    {
+      "id": "sft-v1-line-024998",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-038630",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-008842",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-002220",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-034706",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-038892",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-020976",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-030536",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-021004",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-011368",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005311",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-022442",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-038479",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-017006",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-037531",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-009475",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-024916",
+      "plant_type": "first_order",
+      "passed_generations": 6
+    },
+    {
+      "id": "sft-v1-line-034349",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-038206",
+      "plant_type": "first_order",
+      "passed_generations": 9
+    },
+    {
+      "id": "sft-v1-line-023697",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005258",
+      "plant_type": "first_order",
+      "passed_generations": 7
+    },
+    {
+      "id": "sft-v1-line-011794",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-011759",
+      "plant_type": "first_order",
+      "passed_generations": 7
+    },
+    {
+      "id": "sft-v1-line-018962",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-012052",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-037476",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-033071",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-021820",
+      "plant_type": "second_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-026281",
+      "plant_type": "first_order",
+      "passed_generations": 7
+    },
+    {
+      "id": "sft-v1-line-006663",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-021220",
+      "plant_type": "first_order",
+      "passed_generations": 6
+    },
+    {
+      "id": "sft-v1-line-027385",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-025849",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-022622",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-020592",
+      "plant_type": "first_order",
+      "passed_generations": 9
+    },
+    {
+      "id": "sft-v1-line-023454",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-014866",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-018695",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-023290",
+      "plant_type": "first_order",
+      "passed_generations": 9
+    },
+    {
+      "id": "sft-v1-line-005802",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-011650",
+      "plant_type": "first_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-035869",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-012580",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-011074",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-003765",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-016663",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-011191",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-033808",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-013907",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-025253",
+      "plant_type": "second_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-038247",
+      "plant_type": "first_order",
+      "passed_generations": 5
+    },
+    {
+      "id": "sft-v1-line-022358",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-008420",
+      "plant_type": "first_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-027061",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-037644",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-003206",
+      "plant_type": "second_order",
+      "passed_generations": 3
+    },
+    {
+      "id": "sft-v1-line-033507",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-004843",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-002081",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-000283",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-017513",
+      "plant_type": "first_order",
+      "passed_generations": 5
+    },
+    {
+      "id": "sft-v1-line-007476",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-032583",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-012544",
+      "plant_type": "second_order",
+      "passed_generations": 2
+    },
+    {
+      "id": "sft-v1-line-031445",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-033973",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-031684",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-035727",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-033769",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-017725",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-033365",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-007099",
+      "plant_type": "second_order",
+      "passed_generations": 1
+    },
+    {
+      "id": "sft-v1-line-026823",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-027964",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-034926",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-001522",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-036939",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-023427",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-030744",
+      "plant_type": "first_order",
+      "passed_generations": 6
+    },
+    {
+      "id": "sft-v1-line-000701",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-020755",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-002284",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-022544",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-007703",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-020347",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-004335",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-021187",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-000416",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-025335",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-011259",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-006650",
+      "plant_type": "first_order",
+      "passed_generations": 5
+    },
+    {
+      "id": "sft-v1-line-028578",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005057",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-037583",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-001697",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-035568",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-026994",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-035310",
+      "plant_type": "second_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-025397",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005584",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-018905",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-025901",
+      "plant_type": "second_order",
+      "passed_generations": 8
+    },
+    {
+      "id": "sft-v1-line-017524",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005717",
+      "plant_type": "second_order",
+      "passed_generations": 4
+    },
+    {
+      "id": "sft-v1-line-024753",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-030640",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-005164",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-035848",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-033009",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-020549",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-025831",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-016304",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-010238",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-026010",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-001515",
+      "plant_type": "first_order",
+      "passed_generations": 9
+    },
+    {
+      "id": "sft-v1-line-020071",
+      "plant_type": "second_order",
+      "passed_generations": 3
+    },
+    {
+      "id": "sft-v1-line-024598",
+      "plant_type": "first_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-035600",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-029534",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-012490",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-009694",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-016344",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    },
+    {
+      "id": "sft-v1-line-036753",
+      "plant_type": "first_order",
+      "passed_generations": 10
+    },
+    {
+      "id": "sft-v1-line-025718",
+      "plant_type": "second_order",
+      "passed_generations": 0
+    }
+  ]
+}

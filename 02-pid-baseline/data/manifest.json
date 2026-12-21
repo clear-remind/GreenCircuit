@@ -1,0 +1,49 @@
+{
+  "artifact": "pid_baseline_200.jsonl.gz",
+  "schema_version": 1,
+  "rows": 200,
+  "plant_types": {
+    "first_order": 100,
+    "second_order": 100
+  },
+  "sha256": "622ad887c95e3a440deaef52ab48a6429888a24009d522cc70b3e4661fd19616",
+  "bytes": 85700,
+  "source": {
+    "title": "LLMPIDTuner Balanced SFT Dataset v1.0.0",
+    "filename": "pid_sft_messages_40000.jsonl",
+    "doi": "10.5281/zenodo.21669697",
+    "url": "https://doi.org/10.5281/zenodo.21669697",
+    "sha256": "737ee632d01b405b232046c29d4f9f2e2bcc3d70c1d129897893d3cfb56f39b3",
+    "rows": 40000,
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "selection": {
+    "feedback_depth": 0,
+    "eligible_rows": 21872,
+    "eligible_plant_types": {
+      "second_order": 10948,
+      "first_order": 10924
+    },
+    "seed": 20261201,
+    "method": "For each plant_type retain the 100 smallest SHA-256 ranks of UTF-8 seed:source_line, then interleave in rank order, first_order first.",
+    "smoke_test": "First 8 rows. These are included in the 200-case evaluation panel.",
+    "source_line_numbering": "One-based."
+  },
+  "generation_fields": [
+    "messages"
+  ],
+  "data_changes": "Filtered and sampled source rows. Kept original system and user messages, moving the reference assistant completion and metadata into separate evaluation fields.",
+  "simulation": {
+    "setpoint": 1.0,
+    "sim_time": 4000.0,
+    "num_points": 40001,
+    "time_delay": 1.0,
+    "max_abs_output": 3.0
+  },
+  "precomputed_source_label_checks": {
+    "target_pid_passes": 200,
+    "current_pid_passes": 0,
+    "note": "Counts use metrics stored in the source dataset. They do not measure any Qwen run."
+  }
+}
