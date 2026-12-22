@@ -1,0 +1,23 @@
+{
+  "rows": 6000,
+  "source_dataset": "OASR ioi_dataset",
+  "format_version": 9,
+  "sha256": {
+    "circuit_discovery/__init__.py": "eff1281d135d194ca67f3ea1e608398bb314a63a6c43d5e47b628426dd148c53",
+    "circuit_discovery/circuit.py": "aa302829cf84df31f0e1771c8b04e30011fa467873c262397d9babd336cb5601",
+    "circuit_discovery/models/__init__.py": "2beeabadb276ba04d15d7ca16b0fde26770d45cf4410a615e36907280fc52588",
+    "circuit_discovery/models/modeling_gpt.py": "456d1bd66c6a2dbcecfa5d211e5ab1e5bdcbf6b814dc41b4de508f36175b048e",
+    "circuit_discovery/models/modeling_pythia.py": "4ac1ffac739fc37dc54cd1853590c5bf8180c45304116666a96e6ab0ee0e9950",
+    "circuit_discovery/utils.py": "0770fd3db73e1ff6cf3873e9e4ed1e53c8bee1551774157b9c09010a03da337c",
+    "ioi_backend.py": "6a5d564ed66d47c6ad3d8f6d52c05e018b3ea430c81c8d40143bca5462876f97",
+    "ioi_backward_topology.py": "c54bd20edeb3930de9f92617f517c3d05c4bd1ea7b15eebe956533dd4597ab1e",
+    "ioi_dataset/data-00000-of-00001.arrow": "9bbc31c4e3fcb4339ebfe0433b850baaa45f8563c2d9768cb49ad3a0d527a4dc",
+    "ioi_dataset/dataset_info.json": "b0c5f96549eb2324dc8b5fc021c600f7437e17a86cd2c9e3c9ebc2a0d13aac23",
+    "ioi_dataset/state.json": "bf215105f72495d3543884b5cd7b2746e9098ea5119cfcbf5b0c43acc37c81ac",
+    "ioi_progressive.py": "c4d89eec10d8825fcb2072cae06c8b26e03fab195e49abe70715aed83ba82453",
+    "ioi_topology.py": "6d3b9ad9faeaaf30b51e792e9293e5976b297ff57d18082fdf872b01f266c295",
+    "ioi_two_stage_search.py": "540b6e78ce95b339d68b037d42267d816cf71c07c3a516499efb2e27cdbbb2bc",
+    "ioi_two_stage_topology.py": "1dde80e1a76364e70483d04607cbca204a446754eaf1bf97b08d1670f715296c"
+  },
+  "search_objective": "two_choice_logit_cross_entropy"
+}
