@@ -1,0 +1,10 @@
+case,model,task,split,budget_pct,n,full_correct,mask_correct,retained,run_id
+ioi25,GPT-2 Small,全名 IOI,原测试,25,256,122,243,117,formal-b50af6c7ebf5
+ioi125,GPT-2 Small,全名 IOI,原测试,12.5,256,122,143,57,formal-7b3ffe54e857
+ioi6,GPT-2 Small,全名 IOI,原测试,6,256,122,53,29,formal-c00c58a4237b
+new25,GPT-2 Small,全名 IOI,新姓名,25,256,109,197,86,20261218-000519-090188
+new125,GPT-2 Small,全名 IOI,新姓名,12.5,256,109,103,36,20261218-000519-090188
+new6,GPT-2 Small,全名 IOI,新姓名,6,256,109,51,24,20261218-000519-090188
+tag_gpt25,GPT-2 Small,反意疑问句,测试,25,256,107,160,51,formal-d4a30847a48f
+tag_py25,Pythia-160M,反意疑问句,测试,25,256,120,103,56,formal-f98b18fbaa73
+tag_py50,Pythia-160M,反意疑问句,测试,50,256,120,220,108,formal-d7712bb31ed4

@@ -1,0 +1,101 @@
+{
+  "split": "validation",
+  "validation_sha256": "e223496d31b22550a177b0ebc76cdb85e34f01f37d46a10217a1d3cd27d1f023",
+  "demonstrations_sha256": "a334179ec92d7b53993a3979fcba11798251eb9ebddb7b50128e735bdf53b888",
+  "model": "GPT-2 Small, local OASR full model",
+  "checkpoint": {
+    "gpt2_small_oasr_base_weights.pt": "0f44626c330ef0fb475ced0fae03bd48388f4b5d3d652af7720f1836b49ca3e0"
+  },
+  "device": "cpu",
+  "decoding": "Full-vocabulary greedy decoding, second step uses the generated first token",
+  "n": 256,
+  "first_correct": 105,
+  "both_correct": 103,
+  "number_pairs": 128,
+  "both_items_correct": 39,
+  "by_auxiliary": {
+    "are": {
+      "n": 19,
+      "first_correct": 0,
+      "both_correct": 0
+    },
+    "can": {
+      "n": 18,
+      "first_correct": 18,
+      "both_correct": 18
+    },
+    "could": {
+      "n": 20,
+      "first_correct": 0,
+      "both_correct": 0
+    },
+    "did": {
+      "n": 18,
+      "first_correct": 6,
+      "both_correct": 6
+    },
+    "do": {
+      "n": 18,
+      "first_correct": 0,
+      "both_correct": 0
+    },
+    "does": {
+      "n": 18,
+      "first_correct": 0,
+      "both_correct": 0
+    },
+    "had": {
+      "n": 18,
+      "first_correct": 15,
+      "both_correct": 14
+    },
+    "has": {
+      "n": 18,
+      "first_correct": 6,
+      "both_correct": 6
+    },
+    "have": {
+      "n": 18,
+      "first_correct": 0,
+      "both_correct": 0
+    },
+    "is": {
+      "n": 19,
+      "first_correct": 3,
+      "both_correct": 3
+    },
+    "was": {
+      "n": 18,
+      "first_correct": 13,
+      "both_correct": 13
+    },
+    "were": {
+      "n": 18,
+      "first_correct": 8,
+      "both_correct": 8
+    },
+    "will": {
+      "n": 18,
+      "first_correct": 18,
+      "both_correct": 18
+    },
+    "would": {
+      "n": 18,
+      "first_correct": 18,
+      "both_correct": 17
+    }
+  },
+  "by_demo_answer": {
+    "different_pronoun": {
+      "n": 108,
+      "first_correct": 56,
+      "both_correct": 54
+    },
+    "same_answer": {
+      "n": 148,
+      "first_correct": 49,
+      "both_correct": 49
+    }
+  },
+  "seconds": 191.7
+}

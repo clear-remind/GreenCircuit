@@ -1,0 +1,38 @@
+{
+  "ioi25": [
+    "runs/ioi/formal-b50af6c7ebf5/baseline/test_predictions.jsonl",
+    "runs/ioi/formal-b50af6c7ebf5/direct/test_predictions.jsonl"
+  ],
+  "ioi125": [
+    "runs/ioi/formal-7b3ffe54e857/baseline/test_predictions.jsonl",
+    "runs/ioi/formal-7b3ffe54e857/direct/test_predictions.jsonl"
+  ],
+  "ioi6": [
+    "runs/ioi/formal-c00c58a4237b/baseline/test_predictions.jsonl",
+    "runs/ioi/formal-c00c58a4237b/direct/test_predictions.jsonl"
+  ],
+  "new25": [
+    "runs/ioi_new_names/20261218-000519-090188/baseline_predictions.jsonl",
+    "runs/ioi_new_names/20261218-000519-090188/direct_25_predictions.jsonl"
+  ],
+  "new125": [
+    "runs/ioi_new_names/20261218-000519-090188/baseline_predictions.jsonl",
+    "runs/ioi_new_names/20261218-000519-090188/direct_12_5_predictions.jsonl"
+  ],
+  "new6": [
+    "runs/ioi_new_names/20261218-000519-090188/baseline_predictions.jsonl",
+    "runs/ioi_new_names/20261218-000519-090188/direct_6_predictions.jsonl"
+  ],
+  "tag_gpt25": [
+    "runs/tag_questions/formal-d4a30847a48f/test_full.json",
+    "runs/tag_questions/formal-d4a30847a48f/test_trained.json"
+  ],
+  "tag_py25": [
+    "runs/tag_questions/formal-f98b18fbaa73/test_full.json",
+    "runs/tag_questions/formal-f98b18fbaa73/test_trained.json"
+  ],
+  "tag_py50": [
+    "runs/tag_questions/formal-d7712bb31ed4/test_full.json",
+    "runs/tag_questions/formal-d7712bb31ed4/test_trained.json"
+  ]
+}

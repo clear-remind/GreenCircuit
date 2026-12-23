@@ -1,0 +1,129 @@
+{
+  "task": "Two-token canonical tag questions, negative matrix clause and affirmative tag",
+  "version": "1.0.0",
+  "seed": 14042,
+  "source": "Synthetic English templates and curated word lists",
+  "tokenizer": {
+    "name": "GPT-2",
+    "vocab_size": 50257,
+    "vocab_sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+    "merges_sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+  },
+  "answer_forms": {
+    "is": 318,
+    "are": 389,
+    "was": 373,
+    "were": 547,
+    "has": 468,
+    "have": 423,
+    "had": 550,
+    "do": 466,
+    "does": 857,
+    "did": 750,
+    "can": 460,
+    "could": 714,
+    "will": 481,
+    "would": 561
+  },
+  "prefix_tokens": 147,
+  "demonstrations": {
+    "file": "demonstrations.json",
+    "count": 14,
+    "sha256": "a334179ec92d7b53993a3979fcba11798251eb9ebddb7b50128e735bdf53b888"
+  },
+  "splits": {
+    "train": {
+      "file": "train.jsonl",
+      "rows": 1024,
+      "pairs": 512,
+      "subject_lemmas": 20,
+      "distractor_lemmas": 12,
+      "predicates": 40,
+      "by_auxiliary": {
+        "are": 73,
+        "can": 74,
+        "could": 74,
+        "did": 74,
+        "do": 73,
+        "does": 73,
+        "had": 74,
+        "has": 73,
+        "have": 73,
+        "is": 73,
+        "was": 73,
+        "were": 73,
+        "will": 72,
+        "would": 72
+      },
+      "by_number": {
+        "plural": 512,
+        "singular": 512
+      },
+      "min_prompt_tokens": 157,
+      "max_prompt_tokens": 163,
+      "sha256": "1f8a89700f37244984e418122315c38f0c9f96c1cb6a5b5ed34c02be1b132f09"
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "rows": 256,
+      "pairs": 128,
+      "subject_lemmas": 16,
+      "distractor_lemmas": 8,
+      "predicates": 30,
+      "by_auxiliary": {
+        "are": 19,
+        "can": 18,
+        "could": 20,
+        "did": 18,
+        "do": 18,
+        "does": 18,
+        "had": 18,
+        "has": 18,
+        "have": 18,
+        "is": 19,
+        "was": 18,
+        "were": 18,
+        "will": 18,
+        "would": 18
+      },
+      "by_number": {
+        "plural": 128,
+        "singular": 128
+      },
+      "min_prompt_tokens": 158,
+      "max_prompt_tokens": 164,
+      "sha256": "e223496d31b22550a177b0ebc76cdb85e34f01f37d46a10217a1d3cd27d1f023"
+    },
+    "test": {
+      "file": "test.jsonl",
+      "rows": 256,
+      "pairs": 128,
+      "subject_lemmas": 16,
+      "distractor_lemmas": 8,
+      "predicates": 30,
+      "by_auxiliary": {
+        "are": 18,
+        "can": 18,
+        "could": 18,
+        "did": 18,
+        "do": 18,
+        "does": 18,
+        "had": 18,
+        "has": 18,
+        "have": 18,
+        "is": 18,
+        "was": 19,
+        "were": 19,
+        "will": 18,
+        "would": 20
+      },
+      "by_number": {
+        "plural": 128,
+        "singular": 128
+      },
+      "min_prompt_tokens": 158,
+      "max_prompt_tokens": 165,
+      "sha256": "a1bcab4b1ecfb264c4512aeeb80b9bd44fff8cc3c2dcf0b9ffe3e8a33127b9cc"
+    }
+  }
+}
