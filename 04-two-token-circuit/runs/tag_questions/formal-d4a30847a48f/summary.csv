@@ -1,0 +1,4 @@
+﻿split,model,edges,n,first_correct,second_correct,gold_second_correct,pair_correct,first_accuracy,second_accuracy,gold_second_accuracy,pair_accuracy,paired_n,paired_both_correct,paired_accuracy
+test,full,32491,256,108,200,254,107,0.421875,0.78125,0.9921875,0.41796875,128,40,0.3125
+test,trained,8123,256,256,160,160,160,1.0,0.625,0.625,0.625,128,48,0.375
+test,random,8123,256,0,0,0,0,0.0,0.0,0.0,0.0,128,0,0.0

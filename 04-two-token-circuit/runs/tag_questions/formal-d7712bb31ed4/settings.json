@@ -1,0 +1,26 @@
+{
+  "experiment": "pythia-160m-tag-question-full-vocab-v1",
+  "model": {
+    "config.json": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f",
+    "model.safetensors": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+  },
+  "tokenizer": {
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "tokenizer_config.json": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f",
+    "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+  },
+  "data": "389b3353f88542cba305e2050a9e37785cb90b3dda0c24f359e7850aa0f7ff06",
+  "torch": "2.8.0+cu128",
+  "mode": "formal",
+  "device": "cuda:0",
+  "edge_budget": 16174,
+  "batch_size": 2,
+  "grad_accumulation": 16,
+  "eval_batch_size": 2,
+  "seed": 42,
+  "random_seed": 1729,
+  "epochs": 12,
+  "learning_rate": 0.05,
+  "temperature": 0.5,
+  "gate_noise": 0.25
+}

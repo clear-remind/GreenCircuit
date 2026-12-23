@@ -1,0 +1,93 @@
+{
+  "stage": "direct",
+  "active_connected_edges": 8123,
+  "training": {
+    "best_epoch": 10,
+    "metric": "pair_correct",
+    "validation": {
+      "n": 256,
+      "first_correct": 246,
+      "pair_correct": 245,
+      "gold_surname_correct": 255,
+      "first_accuracy": 0.9609375,
+      "pair_accuracy": 0.95703125,
+      "gold_surname_accuracy": 0.99609375,
+      "surname_given_correct_first": 0.9959349593495935,
+      "by_order": {
+        "recipient_first": {
+          "n": 128,
+          "first_correct": 126,
+          "pair_correct": 126,
+          "gold_surname_correct": 128,
+          "first_accuracy": 0.984375,
+          "pair_accuracy": 0.984375,
+          "gold_surname_accuracy": 1.0,
+          "surname_given_correct_first": 1.0
+        },
+        "recipient_second": {
+          "n": 128,
+          "first_correct": 120,
+          "pair_correct": 119,
+          "gold_surname_correct": 127,
+          "first_accuracy": 0.9375,
+          "pair_accuracy": 0.9296875,
+          "gold_surname_accuracy": 0.9921875,
+          "surname_given_correct_first": 0.9916666666666667
+        }
+      },
+      "swap_pair_n": 128,
+      "swap_pair_both_correct": 118
+    },
+    "effective_edges": 8123,
+    "train_samples": 12288,
+    "optimizer_updates": 384,
+    "train_seconds": 110.22551228478551
+  },
+  "seconds_this_invocation": 126.45859956741333,
+  "validation": {
+    "n": 256,
+    "first_correct": 246,
+    "pair_correct": 245,
+    "gold_surname_correct": 255,
+    "pair_accuracy": 0.95703125,
+    "first_accuracy": 0.9609375,
+    "gold_surname_accuracy": 0.99609375,
+    "both_swaps_correct": 118,
+    "swap_pairs": 128,
+    "by_order": {
+      "recipient_first": {
+        "n": 128,
+        "first_correct": 126,
+        "pair_correct": 126
+      },
+      "recipient_second": {
+        "n": 128,
+        "first_correct": 120,
+        "pair_correct": 119
+      }
+    }
+  },
+  "test": {
+    "n": 256,
+    "first_correct": 246,
+    "pair_correct": 243,
+    "gold_surname_correct": 253,
+    "pair_accuracy": 0.94921875,
+    "first_accuracy": 0.9609375,
+    "gold_surname_accuracy": 0.98828125,
+    "both_swaps_correct": 118,
+    "swap_pairs": 128,
+    "by_order": {
+      "recipient_first": {
+        "n": 128,
+        "first_correct": 127,
+        "pair_correct": 126
+      },
+      "recipient_second": {
+        "n": 128,
+        "first_correct": 119,
+        "pair_correct": 117
+      }
+    }
+  }
+}

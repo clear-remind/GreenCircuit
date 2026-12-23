@@ -1,0 +1,6 @@
+{
+  "all_open_max_diff": 1.811981201171875e-05,
+  "causal_readout_max_diff": 5.340576171875e-05,
+  "connected_edges": 1949,
+  "nonzero_gate_gradients": 31901
+}

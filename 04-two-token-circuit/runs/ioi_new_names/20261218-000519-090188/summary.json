@@ -1,0 +1,331 @@
+{
+  "dataset": {
+    "dataset": "GPT-2 Small v16 full-name IOI with unseen first names and surnames",
+    "n_rows": 256,
+    "n_pairs": 128,
+    "seed": 30721,
+    "sha256": "cadaab3e54fa825e9a1cb7a65e2672f6319ed63d190f1636fcb03a5e9a1f9f50",
+    "first_names": [
+      "Andrew",
+      "Brian",
+      "Charles",
+      "Daniel",
+      "Edward",
+      "Frank",
+      "Henry",
+      "Joseph",
+      "Barbara",
+      "Carol",
+      "Diane",
+      "Emily",
+      "Helen",
+      "Jennifer",
+      "Karen",
+      "Laura"
+    ],
+    "surnames": [
+      "Anderson",
+      "Bailey",
+      "Bennett",
+      "Brooks",
+      "Carter",
+      "Campbell",
+      "Collins",
+      "Cooper",
+      "Cox",
+      "Edwards",
+      "Evans",
+      "Fisher",
+      "Foster",
+      "Garcia",
+      "Gordon",
+      "Griffin",
+      "Henderson",
+      "Hughes",
+      "Jackson",
+      "Johnson",
+      "Jordan",
+      "Kennedy",
+      "Marshall",
+      "Mitchell",
+      "Morris",
+      "Murphy",
+      "Nelson",
+      "Parker",
+      "Perry",
+      "Peterson",
+      "Powell"
+    ],
+    "old_v16_rows_audited": {
+      "train": 4128,
+      "validation": 1040,
+      "test": 1040
+    },
+    "overlap_with_v16_name_vocabulary": 0,
+    "target_tokens_per_row": 2,
+    "model_based_item_screening": false,
+    "n_rows_by_setting_and_order": [
+      {
+        "place": "office",
+        "item": "letter",
+        "recipient_first": false,
+        "n_rows": 32
+      },
+      {
+        "place": "office",
+        "item": "letter",
+        "recipient_first": true,
+        "n_rows": 32
+      },
+      {
+        "place": "park",
+        "item": "book",
+        "recipient_first": false,
+        "n_rows": 32
+      },
+      {
+        "place": "park",
+        "item": "book",
+        "recipient_first": true,
+        "n_rows": 32
+      },
+      {
+        "place": "school",
+        "item": "pencil",
+        "recipient_first": false,
+        "n_rows": 32
+      },
+      {
+        "place": "school",
+        "item": "pencil",
+        "recipient_first": true,
+        "n_rows": 32
+      },
+      {
+        "place": "store",
+        "item": "drink",
+        "recipient_first": false,
+        "n_rows": 32
+      },
+      {
+        "place": "store",
+        "item": "drink",
+        "recipient_first": true,
+        "n_rows": 32
+      }
+    ]
+  },
+  "checkpoint": {
+    "path": "models/gpt2",
+    "config_sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+    "weights_file": "model.safetensors",
+    "weights_bytes": 548105171,
+    "weights_file_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "matches_reference_config_bytes": true,
+    "matches_reference_weights_file_and_size": true
+  },
+  "models": {
+    "baseline": {
+      "n": 256,
+      "first_correct": 136,
+      "pair_correct": 109,
+      "gold_surname_correct": 227,
+      "first_accuracy": 0.53125,
+      "pair_accuracy": 0.42578125,
+      "gold_surname_accuracy": 0.88671875,
+      "surname_given_correct_first": 0.8014705882352942,
+      "by_order": {
+        "recipient_first": {
+          "n": 128,
+          "first_correct": 99,
+          "pair_correct": 72,
+          "gold_surname_correct": 99,
+          "first_accuracy": 0.7734375,
+          "pair_accuracy": 0.5625,
+          "gold_surname_accuracy": 0.7734375,
+          "surname_given_correct_first": 0.7272727272727273
+        },
+        "recipient_second": {
+          "n": 128,
+          "first_correct": 37,
+          "pair_correct": 37,
+          "gold_surname_correct": 128,
+          "first_accuracy": 0.2890625,
+          "pair_accuracy": 0.2890625,
+          "gold_surname_accuracy": 1.0,
+          "surname_given_correct_first": 1.0
+        }
+      },
+      "swap_pair_n": 128,
+      "swap_pair_both_correct": 37,
+      "both_swaps_correct": 37,
+      "swap_pairs": 128,
+      "label": "完整模型",
+      "edge_count": 32491
+    },
+    "direct_25": {
+      "n": 256,
+      "first_correct": 204,
+      "pair_correct": 197,
+      "gold_surname_correct": 248,
+      "first_accuracy": 0.796875,
+      "pair_accuracy": 0.76953125,
+      "gold_surname_accuracy": 0.96875,
+      "surname_given_correct_first": 0.9656862745098039,
+      "by_order": {
+        "recipient_first": {
+          "n": 128,
+          "first_correct": 105,
+          "pair_correct": 99,
+          "gold_surname_correct": 121,
+          "first_accuracy": 0.8203125,
+          "pair_accuracy": 0.7734375,
+          "gold_surname_accuracy": 0.9453125,
+          "surname_given_correct_first": 0.9428571428571428
+        },
+        "recipient_second": {
+          "n": 128,
+          "first_correct": 99,
+          "pair_correct": 98,
+          "gold_surname_correct": 127,
+          "first_accuracy": 0.7734375,
+          "pair_accuracy": 0.765625,
+          "gold_surname_accuracy": 0.9921875,
+          "surname_given_correct_first": 0.98989898989899
+        }
+      },
+      "swap_pair_n": 128,
+      "swap_pair_both_correct": 89,
+      "both_swaps_correct": 89,
+      "swap_pairs": 128,
+      "id": "direct_25",
+      "label": "25% 直训",
+      "file": "masks/direct_25_8123.npy",
+      "edge_count": 8123,
+      "sha256": "edc42e942328915afb1d993a668b4e320422322f361095035044cefafa9c2183",
+      "run_id": "formal-b50af6c7ebf5"
+    },
+    "direct_12_5": {
+      "n": 256,
+      "first_correct": 124,
+      "pair_correct": 103,
+      "gold_surname_correct": 204,
+      "first_accuracy": 0.484375,
+      "pair_accuracy": 0.40234375,
+      "gold_surname_accuracy": 0.796875,
+      "surname_given_correct_first": 0.8306451612903226,
+      "by_order": {
+        "recipient_first": {
+          "n": 128,
+          "first_correct": 24,
+          "pair_correct": 16,
+          "gold_surname_correct": 92,
+          "first_accuracy": 0.1875,
+          "pair_accuracy": 0.125,
+          "gold_surname_accuracy": 0.71875,
+          "surname_given_correct_first": 0.6666666666666666
+        },
+        "recipient_second": {
+          "n": 128,
+          "first_correct": 100,
+          "pair_correct": 87,
+          "gold_surname_correct": 112,
+          "first_accuracy": 0.78125,
+          "pair_accuracy": 0.6796875,
+          "gold_surname_accuracy": 0.875,
+          "surname_given_correct_first": 0.87
+        }
+      },
+      "swap_pair_n": 128,
+      "swap_pair_both_correct": 35,
+      "both_swaps_correct": 35,
+      "swap_pairs": 128,
+      "id": "direct_12_5",
+      "label": "12.5% 直训",
+      "file": "masks/direct_12_5_4061.npy",
+      "edge_count": 4061,
+      "sha256": "a4c72cc45c0aa74b80fd8eb8c882059ae863c72199fad5e639cc90eee5a9f4a0",
+      "run_id": "formal-7b3ffe54e857"
+    },
+    "direct_6": {
+      "n": 256,
+      "first_correct": 99,
+      "pair_correct": 51,
+      "gold_surname_correct": 91,
+      "first_accuracy": 0.38671875,
+      "pair_accuracy": 0.19921875,
+      "gold_surname_accuracy": 0.35546875,
+      "surname_given_correct_first": 0.5151515151515151,
+      "by_order": {
+        "recipient_first": {
+          "n": 128,
+          "first_correct": 99,
+          "pair_correct": 51,
+          "gold_surname_correct": 70,
+          "first_accuracy": 0.7734375,
+          "pair_accuracy": 0.3984375,
+          "gold_surname_accuracy": 0.546875,
+          "surname_given_correct_first": 0.5151515151515151
+        },
+        "recipient_second": {
+          "n": 128,
+          "first_correct": 0,
+          "pair_correct": 0,
+          "gold_surname_correct": 21,
+          "first_accuracy": 0.0,
+          "pair_accuracy": 0.0,
+          "gold_surname_accuracy": 0.1640625,
+          "surname_given_correct_first": null
+        }
+      },
+      "swap_pair_n": 128,
+      "swap_pair_both_correct": 12,
+      "both_swaps_correct": 12,
+      "swap_pairs": 128,
+      "id": "direct_6",
+      "label": "6% 直训",
+      "file": "masks/direct_6_1949.npy",
+      "edge_count": 1949,
+      "sha256": "5ebf26d011028984c61b1eda95cb7b165e30c02ba3c7467c3207b13d0fe39da3",
+      "run_id": "formal-c00c58a4237b"
+    }
+  },
+  "comparisons": {
+    "direct_25": {
+      "n": 256,
+      "baseline_correct": 109,
+      "both_correct": 86,
+      "lost": 23,
+      "gained": 111,
+      "both_wrong": 36,
+      "retention": 0.7889908256880734,
+      "exact_agreement": 86,
+      "exact_agreement_rate": 0.3359375,
+      "net_accuracy_delta": 0.34375
+    },
+    "direct_12_5": {
+      "n": 256,
+      "baseline_correct": 109,
+      "both_correct": 36,
+      "lost": 73,
+      "gained": 67,
+      "both_wrong": 80,
+      "retention": 0.3302752293577982,
+      "exact_agreement": 36,
+      "exact_agreement_rate": 0.140625,
+      "net_accuracy_delta": -0.0234375
+    },
+    "direct_6": {
+      "n": 256,
+      "baseline_correct": 109,
+      "both_correct": 24,
+      "lost": 85,
+      "gained": 27,
+      "both_wrong": 120,
+      "retention": 0.22018348623853212,
+      "exact_agreement": 24,
+      "exact_agreement_rate": 0.09375,
+      "net_accuracy_delta": -0.2265625
+    }
+  }
+}

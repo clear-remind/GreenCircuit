@@ -1,0 +1,5 @@
+﻿model,edge_count,n,pair_correct,pair_accuracy,first_correct,gold_surname_correct,recipient_first_pair_correct,recipient_second_pair_correct,both_swaps_correct,swap_pairs,baseline_correct,both_correct,lost,gained,retention,exact_agreement
+baseline,32491,256,109,0.42578125,136,227,72,37,37,128,,,,,,
+direct_25,8123,256,197,0.76953125,204,248,99,98,89,128,109,86,23,111,0.7889908256880734,86
+direct_12_5,4061,256,103,0.40234375,124,204,16,87,35,128,109,36,73,67,0.3302752293577982,36
+direct_6,1949,256,51,0.19921875,99,91,51,0,12,128,109,24,85,27,0.22018348623853212,24

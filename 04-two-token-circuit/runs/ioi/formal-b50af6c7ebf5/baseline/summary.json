@@ -1,0 +1,52 @@
+{
+  "stage": "baseline",
+  "active_connected_edges": 32491,
+  "training": {},
+  "seconds_this_invocation": 3.312430564314127,
+  "validation": {
+    "n": 256,
+    "first_correct": 139,
+    "pair_correct": 130,
+    "gold_surname_correct": 245,
+    "pair_accuracy": 0.5078125,
+    "first_accuracy": 0.54296875,
+    "gold_surname_accuracy": 0.95703125,
+    "both_swaps_correct": 57,
+    "swap_pairs": 128,
+    "by_order": {
+      "recipient_first": {
+        "n": 128,
+        "first_correct": 96,
+        "pair_correct": 87
+      },
+      "recipient_second": {
+        "n": 128,
+        "first_correct": 43,
+        "pair_correct": 43
+      }
+    }
+  },
+  "test": {
+    "n": 256,
+    "first_correct": 136,
+    "pair_correct": 122,
+    "gold_surname_correct": 239,
+    "pair_accuracy": 0.4765625,
+    "first_accuracy": 0.53125,
+    "gold_surname_accuracy": 0.93359375,
+    "both_swaps_correct": 49,
+    "swap_pairs": 128,
+    "by_order": {
+      "recipient_first": {
+        "n": 128,
+        "first_correct": 91,
+        "pair_correct": 77
+      },
+      "recipient_second": {
+        "n": 128,
+        "first_correct": 45,
+        "pair_correct": 45
+      }
+    }
+  }
+}

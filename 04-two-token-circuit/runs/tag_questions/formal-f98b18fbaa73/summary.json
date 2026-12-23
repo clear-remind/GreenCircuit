@@ -1,0 +1,53 @@
+[
+  {
+    "split": "test",
+    "model": "full",
+    "edges": 32347,
+    "n": 256,
+    "first_correct": 122,
+    "second_correct": 153,
+    "gold_second_correct": 254,
+    "pair_correct": 120,
+    "first_accuracy": 0.4765625,
+    "second_accuracy": 0.59765625,
+    "gold_second_accuracy": 0.9921875,
+    "pair_accuracy": 0.46875,
+    "paired_n": 128,
+    "paired_both_correct": 50,
+    "paired_accuracy": 0.390625
+  },
+  {
+    "split": "test",
+    "model": "trained",
+    "edges": 8087,
+    "n": 256,
+    "first_correct": 129,
+    "second_correct": 190,
+    "gold_second_correct": 182,
+    "pair_correct": 103,
+    "first_accuracy": 0.50390625,
+    "second_accuracy": 0.7421875,
+    "gold_second_accuracy": 0.7109375,
+    "pair_accuracy": 0.40234375,
+    "paired_n": 128,
+    "paired_both_correct": 32,
+    "paired_accuracy": 0.25
+  },
+  {
+    "split": "test",
+    "model": "random",
+    "edges": 8087,
+    "n": 256,
+    "first_correct": 0,
+    "second_correct": 0,
+    "gold_second_correct": 0,
+    "pair_correct": 0,
+    "first_accuracy": 0.0,
+    "second_accuracy": 0.0,
+    "gold_second_accuracy": 0.0,
+    "pair_accuracy": 0.0,
+    "paired_n": 128,
+    "paired_both_correct": 0,
+    "paired_accuracy": 0.0
+  }
+]

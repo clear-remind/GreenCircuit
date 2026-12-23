@@ -1,0 +1,4214 @@
+[
+  {
+    "epoch": 1,
+    "train_cross_entropy": 6.75473165512085,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.80193599998893,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32473,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 0,
+      "second_correct": 0,
+      "gold_second_correct": 0,
+      "pair_correct": 0,
+      "first_accuracy": 0.0,
+      "second_accuracy": 0.0,
+      "gold_second_accuracy": 0.0,
+      "pair_accuracy": 0.0,
+      "paired_n": 128,
+      "paired_both_correct": 0,
+      "paired_accuracy": 0.0,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 2,
+    "train_cross_entropy": 4.529105186462402,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.85318910000206,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32447,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 0,
+      "second_correct": 63,
+      "gold_second_correct": 95,
+      "pair_correct": 0,
+      "first_accuracy": 0.0,
+      "second_accuracy": 0.24609375,
+      "gold_second_accuracy": 0.37109375,
+      "pair_accuracy": 0.0,
+      "paired_n": 128,
+      "paired_both_correct": 0,
+      "paired_accuracy": 0.0,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 7,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.3684210526315789,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.25,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.0
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.0
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 14,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.7777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.0
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.0
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 11,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.6111111111111112,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.47368421052631576,
+          "gold_second_accuracy": 0.47368421052631576,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 0,
+          "second_correct": 63,
+          "gold_second_correct": 63,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 32,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 32,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.0
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 63,
+          "gold_second_correct": 63,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.4921875,
+          "gold_second_accuracy": 0.4921875,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.25,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.0
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 16,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.23684210526315788,
+          "gold_second_accuracy": 0.42105263157894735,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.25,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.0
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.0
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 8,
+          "gold_second_correct": 22,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.6111111111111112,
+          "pair_accuracy": 0.0
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 10,
+          "gold_second_correct": 21,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.5833333333333334,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "train_cross_entropy": 3.4754843711853027,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.62277590000303,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32473,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 0,
+      "second_correct": 0,
+      "gold_second_correct": 133,
+      "pair_correct": 0,
+      "first_accuracy": 0.0,
+      "second_accuracy": 0.0,
+      "gold_second_accuracy": 0.51953125,
+      "pair_accuracy": 0.0,
+      "paired_n": 128,
+      "paired_both_correct": 0,
+      "paired_accuracy": 0.0,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 19,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 7,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 7,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.0
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.14285714285714285,
+          "pair_accuracy": 0.0
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 124,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.96875,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 124,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.96875,
+          "pair_accuracy": 0.0
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0703125,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 19,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 7,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 25,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.6944444444444444,
+          "pair_accuracy": 0.0
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 4,
+    "train_cross_entropy": 2.9202475547790527,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.89333890000125,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32477,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 18,
+      "second_correct": 127,
+      "gold_second_correct": 127,
+      "pair_correct": 9,
+      "first_accuracy": 0.0703125,
+      "second_accuracy": 0.49609375,
+      "gold_second_accuracy": 0.49609375,
+      "pair_accuracy": 0.03515625,
+      "paired_n": 128,
+      "paired_both_correct": 0,
+      "paired_accuracy": 0.0,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 8,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.45,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 5,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.07692307692307693,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 4,
+          "second_correct": 1,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.06349206349206349,
+          "second_accuracy": 0.015873015873015872,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 9,
+          "second_correct": 126,
+          "gold_second_correct": 127,
+          "pair_correct": 9,
+          "first_accuracy": 0.0703125,
+          "second_accuracy": 0.984375,
+          "gold_second_accuracy": 0.9921875,
+          "pair_accuracy": 0.0703125
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 9,
+          "second_correct": 126,
+          "gold_second_correct": 127,
+          "pair_correct": 9,
+          "first_accuracy": 0.0703125,
+          "second_accuracy": 0.984375,
+          "gold_second_accuracy": 0.9921875,
+          "pair_accuracy": 0.0703125
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 9,
+          "second_correct": 1,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0703125,
+          "second_accuracy": 0.0078125,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 0,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 8,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.0
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.45,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 5,
+    "train_cross_entropy": 2.505176305770874,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.7916719999921,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32473,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 111,
+      "second_correct": 62,
+      "gold_second_correct": 66,
+      "pair_correct": 24,
+      "first_accuracy": 0.43359375,
+      "second_accuracy": 0.2421875,
+      "gold_second_accuracy": 0.2578125,
+      "pair_accuracy": 0.09375,
+      "paired_n": 128,
+      "paired_both_correct": 0,
+      "paired_accuracy": 0.0,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 10,
+          "second_correct": 5,
+          "gold_second_correct": 4,
+          "pair_correct": 3,
+          "first_accuracy": 0.5555555555555556,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.25,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.25
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 1,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.05555555555555555,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 3,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.16666666666666666,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.0
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 12,
+          "gold_second_correct": 11,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.631578947368421,
+          "gold_second_accuracy": 0.5789473684210527,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 2,
+          "second_correct": 7,
+          "gold_second_correct": 9,
+          "pair_correct": 2,
+          "first_accuracy": 0.1111111111111111,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.1111111111111111
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 6,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.3333333333333333,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 5,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 2,
+          "first_accuracy": 0.2777777777777778,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.1111111111111111
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 23,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 3,
+          "first_accuracy": 0.35384615384615387,
+          "second_accuracy": 0.13846153846153847,
+          "gold_second_accuracy": 0.13846153846153847,
+          "pair_accuracy": 0.046153846153846156
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 24,
+          "second_correct": 53,
+          "gold_second_correct": 57,
+          "pair_correct": 21,
+          "first_accuracy": 0.38095238095238093,
+          "second_accuracy": 0.8412698412698413,
+          "gold_second_accuracy": 0.9047619047619048,
+          "pair_accuracy": 0.3333333333333333
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 64,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 64,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 47,
+          "second_correct": 62,
+          "gold_second_correct": 66,
+          "pair_correct": 24,
+          "first_accuracy": 0.3671875,
+          "second_accuracy": 0.484375,
+          "gold_second_accuracy": 0.515625,
+          "pair_accuracy": 0.1875
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 20,
+          "second_correct": 7,
+          "gold_second_correct": 9,
+          "pair_correct": 2,
+          "first_accuracy": 0.5555555555555556,
+          "second_accuracy": 0.19444444444444445,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.05555555555555555
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 19,
+          "second_correct": 12,
+          "gold_second_correct": 11,
+          "pair_correct": 0,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.3157894736842105,
+          "gold_second_accuracy": 0.2894736842105263,
+          "pair_accuracy": 0.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 10,
+          "second_correct": 5,
+          "gold_second_correct": 4,
+          "pair_correct": 3,
+          "first_accuracy": 0.5555555555555556,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.16666666666666666
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.25,
+          "gold_second_accuracy": 0.25,
+          "pair_accuracy": 0.25
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 19,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 0.5277777777777778,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 3,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.16666666666666666,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 0,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 4,
+          "gold_second_correct": 6,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.3333333333333333,
+          "pair_accuracy": 0.0
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 5,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 2,
+          "first_accuracy": 0.2777777777777778,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.1111111111111111
+        }
+      }
+    }
+  },
+  {
+    "epoch": 6,
+    "train_cross_entropy": 2.035756826400757,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.69050589999824,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32471,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 170,
+      "second_correct": 137,
+      "gold_second_correct": 137,
+      "pair_correct": 97,
+      "first_accuracy": 0.6640625,
+      "second_accuracy": 0.53515625,
+      "gold_second_accuracy": 0.53515625,
+      "pair_accuracy": 0.37890625,
+      "paired_n": 128,
+      "paired_both_correct": 0,
+      "paired_accuracy": 0.0,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 5,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 5,
+          "first_accuracy": 0.2777777777777778,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 42,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 0.6461538461538462,
+          "second_accuracy": 0.13846153846153847,
+          "gold_second_accuracy": 0.13846153846153847,
+          "pair_accuracy": 0.13846153846153847
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 40,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.6349206349206349,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 88,
+          "second_correct": 128,
+          "gold_second_correct": 128,
+          "pair_correct": 88,
+          "first_accuracy": 0.6875,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.6875
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 88,
+          "second_correct": 128,
+          "gold_second_correct": 128,
+          "pair_correct": 88,
+          "first_accuracy": 0.6875,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.6875
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 82,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 0.640625,
+          "second_accuracy": 0.0703125,
+          "gold_second_accuracy": 0.0703125,
+          "pair_accuracy": 0.0703125
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 18,
+          "second_correct": 23,
+          "gold_second_correct": 23,
+          "pair_correct": 5,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.6388888888888888,
+          "gold_second_accuracy": 0.6388888888888888,
+          "pair_accuracy": 0.1388888888888889
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 23,
+          "second_correct": 22,
+          "gold_second_correct": 22,
+          "pair_correct": 9,
+          "first_accuracy": 0.6388888888888888,
+          "second_accuracy": 0.6111111111111112,
+          "gold_second_accuracy": 0.6111111111111112,
+          "pair_accuracy": 0.25
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        }
+      }
+    }
+  },
+  {
+    "epoch": 7,
+    "train_cross_entropy": 1.6235517263412476,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.6152476999996,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32475,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 189,
+      "second_correct": 112,
+      "gold_second_correct": 128,
+      "pair_correct": 92,
+      "first_accuracy": 0.73828125,
+      "second_accuracy": 0.4375,
+      "gold_second_accuracy": 0.5,
+      "pair_accuracy": 0.359375,
+      "paired_n": 128,
+      "paired_both_correct": 5,
+      "paired_accuracy": 0.0390625,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 19,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 0.95,
+          "second_accuracy": 0.4,
+          "gold_second_accuracy": 0.4,
+          "pair_accuracy": 0.4
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 0,
+          "gold_second_correct": 18,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 0.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 7,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.47368421052631576,
+          "gold_second_accuracy": 0.47368421052631576,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 7,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 5,
+          "first_accuracy": 0.3888888888888889,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 6,
+          "gold_second_correct": 6,
+          "pair_correct": 6,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3333333333333333,
+          "gold_second_accuracy": 0.3333333333333333,
+          "pair_accuracy": 0.3333333333333333
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 44,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 0.676923076923077,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 45,
+          "second_correct": 59,
+          "gold_second_correct": 59,
+          "pair_correct": 41,
+          "first_accuracy": 0.7142857142857143,
+          "second_accuracy": 0.9365079365079365,
+          "gold_second_accuracy": 0.9365079365079365,
+          "pair_accuracy": 0.6507936507936508
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 100,
+          "second_correct": 53,
+          "gold_second_correct": 69,
+          "pair_correct": 51,
+          "first_accuracy": 0.78125,
+          "second_accuracy": 0.4140625,
+          "gold_second_accuracy": 0.5390625,
+          "pair_accuracy": 0.3984375
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 100,
+          "second_correct": 53,
+          "gold_second_correct": 69,
+          "pair_correct": 51,
+          "first_accuracy": 0.78125,
+          "second_accuracy": 0.4140625,
+          "gold_second_accuracy": 0.5390625,
+          "pair_accuracy": 0.3984375
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 89,
+          "second_correct": 59,
+          "gold_second_correct": 59,
+          "pair_correct": 41,
+          "first_accuracy": 0.6953125,
+          "second_accuracy": 0.4609375,
+          "gold_second_accuracy": 0.4609375,
+          "pair_accuracy": 0.3203125
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 25,
+          "second_correct": 27,
+          "gold_second_correct": 27,
+          "pair_correct": 23,
+          "first_accuracy": 0.6944444444444444,
+          "second_accuracy": 0.75,
+          "gold_second_accuracy": 0.75,
+          "pair_accuracy": 0.6388888888888888
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 19,
+          "second_correct": 28,
+          "gold_second_correct": 28,
+          "pair_correct": 19,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.7368421052631579,
+          "gold_second_accuracy": 0.7368421052631579,
+          "pair_accuracy": 0.5
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 19,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 0.95,
+          "second_accuracy": 0.4,
+          "gold_second_accuracy": 0.4,
+          "pair_accuracy": 0.4
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 26,
+          "pair_correct": 8,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.7222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 0,
+          "second_correct": 7,
+          "gold_second_correct": 5,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.0
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 6,
+          "gold_second_correct": 6,
+          "pair_correct": 6,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3333333333333333,
+          "gold_second_accuracy": 0.3333333333333333,
+          "pair_accuracy": 0.3333333333333333
+        }
+      }
+    }
+  },
+  {
+    "epoch": 8,
+    "train_cross_entropy": 1.4761130809783936,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.55465260001074,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32475,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 236,
+      "second_correct": 123,
+      "gold_second_correct": 124,
+      "pair_correct": 113,
+      "first_accuracy": 0.921875,
+      "second_accuracy": 0.48046875,
+      "gold_second_accuracy": 0.484375,
+      "pair_accuracy": 0.44140625,
+      "paired_n": 128,
+      "paired_both_correct": 18,
+      "paired_accuracy": 0.140625,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.35,
+          "gold_second_accuracy": 0.35,
+          "pair_accuracy": 0.35
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 0,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 0,
+          "first_accuracy": 0.0,
+          "second_accuracy": 0.5263157894736842,
+          "gold_second_accuracy": 0.5263157894736842,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 17,
+          "second_correct": 8,
+          "gold_second_correct": 9,
+          "pair_correct": 8,
+          "first_accuracy": 0.9444444444444444,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 54,
+          "second_correct": 59,
+          "gold_second_correct": 60,
+          "pair_correct": 49,
+          "first_accuracy": 0.8307692307692308,
+          "second_accuracy": 0.9076923076923077,
+          "gold_second_accuracy": 0.9230769230769231,
+          "pair_accuracy": 0.7538461538461538
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 54,
+          "second_correct": 2,
+          "gold_second_correct": 2,
+          "pair_correct": 2,
+          "first_accuracy": 0.8571428571428571,
+          "second_accuracy": 0.031746031746031744,
+          "gold_second_accuracy": 0.031746031746031744,
+          "pair_accuracy": 0.031746031746031744
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 62,
+          "gold_second_correct": 62,
+          "pair_correct": 62,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.484375,
+          "gold_second_accuracy": 0.484375,
+          "pair_accuracy": 0.484375
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 62,
+          "gold_second_correct": 62,
+          "pair_correct": 62,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.484375,
+          "gold_second_accuracy": 0.484375,
+          "pair_accuracy": 0.484375
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 108,
+          "second_correct": 61,
+          "gold_second_correct": 62,
+          "pair_correct": 51,
+          "first_accuracy": 0.84375,
+          "second_accuracy": 0.4765625,
+          "gold_second_accuracy": 0.484375,
+          "pair_accuracy": 0.3984375
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 35,
+          "second_correct": 26,
+          "gold_second_correct": 27,
+          "pair_correct": 26,
+          "first_accuracy": 0.9722222222222222,
+          "second_accuracy": 0.7222222222222222,
+          "gold_second_accuracy": 0.75,
+          "pair_accuracy": 0.7222222222222222
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 19,
+          "second_correct": 29,
+          "gold_second_correct": 29,
+          "pair_correct": 19,
+          "first_accuracy": 0.5,
+          "second_accuracy": 0.7631578947368421,
+          "gold_second_accuracy": 0.7631578947368421,
+          "pair_accuracy": 0.5
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.35,
+          "gold_second_accuracy": 0.35,
+          "pair_accuracy": 0.35
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 28,
+          "gold_second_correct": 28,
+          "pair_correct": 28,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7777777777777778,
+          "gold_second_accuracy": 0.7777777777777778,
+          "pair_accuracy": 0.7777777777777778
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        }
+      }
+    }
+  },
+  {
+    "epoch": 9,
+    "train_cross_entropy": 1.4349452257156372,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.55977469999925,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32477,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 255,
+      "second_correct": 141,
+      "gold_second_correct": 141,
+      "pair_correct": 140,
+      "first_accuracy": 0.99609375,
+      "second_accuracy": 0.55078125,
+      "gold_second_accuracy": 0.55078125,
+      "pair_accuracy": 0.546875,
+      "paired_n": 128,
+      "paired_both_correct": 16,
+      "paired_accuracy": 0.125,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 19,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 9,
+          "first_accuracy": 0.95,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.45
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 2,
+          "gold_second_correct": 2,
+          "pair_correct": 2,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.1111111111111111,
+          "gold_second_accuracy": 0.1111111111111111,
+          "pair_accuracy": 0.1111111111111111
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 65,
+          "second_correct": 16,
+          "gold_second_correct": 16,
+          "pair_correct": 16,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.24615384615384617,
+          "gold_second_accuracy": 0.24615384615384617,
+          "pair_accuracy": 0.24615384615384617
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 63,
+          "second_correct": 0,
+          "gold_second_correct": 0,
+          "pair_correct": 0,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.0,
+          "gold_second_accuracy": 0.0,
+          "pair_accuracy": 0.0
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 127,
+          "second_correct": 125,
+          "gold_second_correct": 125,
+          "pair_correct": 124,
+          "first_accuracy": 0.9921875,
+          "second_accuracy": 0.9765625,
+          "gold_second_accuracy": 0.9765625,
+          "pair_accuracy": 0.96875
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 127,
+          "second_correct": 125,
+          "gold_second_correct": 125,
+          "pair_correct": 124,
+          "first_accuracy": 0.9921875,
+          "second_accuracy": 0.9765625,
+          "gold_second_accuracy": 0.9765625,
+          "pair_accuracy": 0.96875
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 16,
+          "gold_second_correct": 16,
+          "pair_correct": 16,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.125,
+          "gold_second_accuracy": 0.125,
+          "pair_accuracy": 0.125
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 20,
+          "gold_second_correct": 20,
+          "pair_correct": 20,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 38,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 19,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 9,
+          "first_accuracy": 0.95,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.45
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 23,
+          "gold_second_correct": 23,
+          "pair_correct": 23,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.6388888888888888,
+          "gold_second_accuracy": 0.6388888888888888,
+          "pair_accuracy": 0.6388888888888888
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 26,
+          "gold_second_correct": 26,
+          "pair_correct": 26,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7222222222222222,
+          "gold_second_accuracy": 0.7222222222222222,
+          "pair_accuracy": 0.7222222222222222
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        }
+      }
+    }
+  },
+  {
+    "epoch": 10,
+    "train_cross_entropy": 0.9385073781013489,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.6073303000012,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32477,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 256,
+      "second_correct": 160,
+      "gold_second_correct": 160,
+      "pair_correct": 160,
+      "first_accuracy": 1.0,
+      "second_accuracy": 0.625,
+      "gold_second_accuracy": 0.625,
+      "pair_accuracy": 0.625,
+      "paired_n": 128,
+      "paired_both_correct": 35,
+      "paired_accuracy": 0.2734375,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.47368421052631576,
+          "gold_second_accuracy": 0.47368421052631576,
+          "pair_accuracy": 0.47368421052631576
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 65,
+          "second_correct": 26,
+          "gold_second_correct": 26,
+          "pair_correct": 26,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4,
+          "gold_second_accuracy": 0.4,
+          "pair_accuracy": 0.4
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 63,
+          "second_correct": 15,
+          "gold_second_correct": 15,
+          "pair_correct": 15,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.23809523809523808,
+          "gold_second_accuracy": 0.23809523809523808,
+          "pair_accuracy": 0.23809523809523808
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 119,
+          "gold_second_correct": 119,
+          "pair_correct": 119,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.9296875,
+          "gold_second_accuracy": 0.9296875,
+          "pair_accuracy": 0.9296875
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 119,
+          "gold_second_correct": 119,
+          "pair_correct": 119,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.9296875,
+          "gold_second_accuracy": 0.9296875,
+          "pair_accuracy": 0.9296875
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 41,
+          "gold_second_correct": 41,
+          "pair_correct": 41,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3203125,
+          "gold_second_accuracy": 0.3203125,
+          "pair_accuracy": 0.3203125
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 27,
+          "gold_second_correct": 27,
+          "pair_correct": 27,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.75,
+          "gold_second_accuracy": 0.75,
+          "pair_accuracy": 0.75
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 38,
+          "second_correct": 28,
+          "gold_second_correct": 28,
+          "pair_correct": 28,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7368421052631579,
+          "gold_second_accuracy": 0.7368421052631579,
+          "pair_accuracy": 0.7368421052631579
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 28,
+          "gold_second_correct": 28,
+          "pair_correct": 28,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7777777777777778,
+          "gold_second_accuracy": 0.7777777777777778,
+          "pair_accuracy": 0.7777777777777778
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4444444444444444,
+          "gold_second_accuracy": 0.4444444444444444,
+          "pair_accuracy": 0.4444444444444444
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 25,
+          "gold_second_correct": 25,
+          "pair_correct": 25,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.6944444444444444,
+          "gold_second_accuracy": 0.6944444444444444,
+          "pair_accuracy": 0.6944444444444444
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        }
+      }
+    }
+  },
+  {
+    "epoch": 11,
+    "train_cross_entropy": 0.8035564422607422,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.6318009999959,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32477,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 256,
+      "second_correct": 162,
+      "gold_second_correct": 162,
+      "pair_correct": 162,
+      "first_accuracy": 1.0,
+      "second_accuracy": 0.6328125,
+      "gold_second_accuracy": 0.6328125,
+      "pair_accuracy": 0.6328125,
+      "paired_n": 128,
+      "paired_both_correct": 48,
+      "paired_accuracy": 0.375,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4,
+          "gold_second_accuracy": 0.4,
+          "pair_accuracy": 0.4
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 17,
+          "gold_second_correct": 17,
+          "pair_correct": 17,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.9444444444444444,
+          "gold_second_accuracy": 0.9444444444444444,
+          "pair_accuracy": 0.9444444444444444
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.42105263157894735,
+          "gold_second_accuracy": 0.42105263157894735,
+          "pair_accuracy": 0.42105263157894735
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 12,
+          "gold_second_correct": 12,
+          "pair_correct": 12,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.6666666666666666,
+          "gold_second_accuracy": 0.6666666666666666,
+          "pair_accuracy": 0.6666666666666666
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 65,
+          "second_correct": 35,
+          "gold_second_correct": 35,
+          "pair_correct": 35,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5384615384615384,
+          "gold_second_accuracy": 0.5384615384615384,
+          "pair_accuracy": 0.5384615384615384
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 63,
+          "second_correct": 35,
+          "gold_second_correct": 35,
+          "pair_correct": 35,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 92,
+          "gold_second_correct": 92,
+          "pair_correct": 92,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.71875,
+          "gold_second_accuracy": 0.71875,
+          "pair_accuracy": 0.71875
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 92,
+          "gold_second_correct": 92,
+          "pair_correct": 92,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.71875,
+          "gold_second_accuracy": 0.71875,
+          "pair_accuracy": 0.71875
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 70,
+          "gold_second_correct": 70,
+          "pair_correct": 70,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.546875,
+          "gold_second_accuracy": 0.546875,
+          "pair_accuracy": 0.546875
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 30,
+          "gold_second_correct": 30,
+          "pair_correct": 30,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.8333333333333334,
+          "gold_second_accuracy": 0.8333333333333334,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 38,
+          "second_correct": 27,
+          "gold_second_correct": 27,
+          "pair_correct": 27,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7105263157894737,
+          "gold_second_accuracy": 0.7105263157894737,
+          "pair_accuracy": 0.7105263157894737
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 8,
+          "gold_second_correct": 8,
+          "pair_correct": 8,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4,
+          "gold_second_accuracy": 0.4,
+          "pair_accuracy": 0.4
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 35,
+          "gold_second_correct": 35,
+          "pair_correct": 35,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.9722222222222222,
+          "gold_second_accuracy": 0.9722222222222222,
+          "pair_accuracy": 0.9722222222222222
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 28,
+          "gold_second_correct": 28,
+          "pair_correct": 28,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7777777777777778,
+          "gold_second_accuracy": 0.7777777777777778,
+          "pair_accuracy": 0.7777777777777778
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 7,
+          "gold_second_correct": 7,
+          "pair_correct": 7,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3888888888888889,
+          "gold_second_accuracy": 0.3888888888888889,
+          "pair_accuracy": 0.3888888888888889
+        }
+      }
+    }
+  },
+  {
+    "epoch": 12,
+    "train_cross_entropy": 0.7257334589958191,
+    "train_samples": 1024,
+    "optimizer_updates": 32,
+    "train_seconds": 74.91208000000915,
+    "peak_reserved_gib": 5.31640625,
+    "first_update_gradients_nonzero": 32451,
+    "hard_edges": 8123,
+    "validation": {
+      "n": 256,
+      "first_correct": 256,
+      "second_correct": 158,
+      "gold_second_correct": 158,
+      "pair_correct": 158,
+      "first_accuracy": 1.0,
+      "second_accuracy": 0.6171875,
+      "gold_second_accuracy": 0.6171875,
+      "pair_accuracy": 0.6171875,
+      "paired_n": 128,
+      "paired_both_correct": 42,
+      "paired_accuracy": 0.328125,
+      "by_auxiliary": {
+        "are": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 19,
+          "gold_second_correct": 19,
+          "pair_correct": 19,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "did": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "do": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "does": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 12,
+          "gold_second_correct": 12,
+          "pair_correct": 12,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.6666666666666666,
+          "gold_second_accuracy": 0.6666666666666666,
+          "pair_accuracy": 0.6666666666666666
+        },
+        "had": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 6,
+          "gold_second_correct": 6,
+          "pair_correct": 6,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3333333333333333,
+          "gold_second_accuracy": 0.3333333333333333,
+          "pair_accuracy": 0.3333333333333333
+        },
+        "has": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        },
+        "have": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "is": {
+          "n": 19,
+          "first_correct": 19,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5263157894736842,
+          "gold_second_accuracy": 0.5263157894736842,
+          "pair_accuracy": 0.5263157894736842
+        },
+        "was": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "were": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 18,
+          "gold_second_correct": 18,
+          "pair_correct": 18,
+          "first_accuracy": 1.0,
+          "second_accuracy": 1.0,
+          "gold_second_accuracy": 1.0,
+          "pair_accuracy": 1.0
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        }
+      },
+      "by_pronoun": {
+        "he": {
+          "n": 65,
+          "first_correct": 65,
+          "second_correct": 49,
+          "gold_second_correct": 49,
+          "pair_correct": 49,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7538461538461538,
+          "gold_second_accuracy": 0.7538461538461538,
+          "pair_accuracy": 0.7538461538461538
+        },
+        "she": {
+          "n": 63,
+          "first_correct": 63,
+          "second_correct": 6,
+          "gold_second_correct": 6,
+          "pair_correct": 6,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.09523809523809523,
+          "gold_second_accuracy": 0.09523809523809523,
+          "pair_accuracy": 0.09523809523809523
+        },
+        "they": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 103,
+          "gold_second_correct": 103,
+          "pair_correct": 103,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.8046875,
+          "gold_second_accuracy": 0.8046875,
+          "pair_accuracy": 0.8046875
+        }
+      },
+      "by_number": {
+        "plural": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 103,
+          "gold_second_correct": 103,
+          "pair_correct": 103,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.8046875,
+          "gold_second_accuracy": 0.8046875,
+          "pair_accuracy": 0.8046875
+        },
+        "singular": {
+          "n": 128,
+          "first_correct": 128,
+          "second_correct": 55,
+          "gold_second_correct": 55,
+          "pair_correct": 55,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.4296875,
+          "gold_second_accuracy": 0.4296875,
+          "pair_accuracy": 0.4296875
+        }
+      },
+      "by_family": {
+        "be_past": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 27,
+          "gold_second_correct": 27,
+          "pair_correct": 27,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.75,
+          "gold_second_accuracy": 0.75,
+          "pair_accuracy": 0.75
+        },
+        "be_present": {
+          "n": 38,
+          "first_correct": 38,
+          "second_correct": 29,
+          "gold_second_correct": 29,
+          "pair_correct": 29,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7631578947368421,
+          "gold_second_accuracy": 0.7631578947368421,
+          "pair_accuracy": 0.7631578947368421
+        },
+        "can": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 4,
+          "gold_second_correct": 4,
+          "pair_correct": 4,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2222222222222222,
+          "gold_second_accuracy": 0.2222222222222222,
+          "pair_accuracy": 0.2222222222222222
+        },
+        "could": {
+          "n": 20,
+          "first_correct": 20,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "do_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 5,
+          "gold_second_correct": 5,
+          "pair_correct": 5,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.2777777777777778,
+          "gold_second_accuracy": 0.2777777777777778,
+          "pair_accuracy": 0.2777777777777778
+        },
+        "do_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 30,
+          "gold_second_correct": 30,
+          "pair_correct": 30,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.8333333333333334,
+          "gold_second_accuracy": 0.8333333333333334,
+          "pair_accuracy": 0.8333333333333334
+        },
+        "have_past": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 6,
+          "gold_second_correct": 6,
+          "pair_correct": 6,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.3333333333333333,
+          "gold_second_accuracy": 0.3333333333333333,
+          "pair_accuracy": 0.3333333333333333
+        },
+        "have_present": {
+          "n": 36,
+          "first_correct": 36,
+          "second_correct": 28,
+          "gold_second_correct": 28,
+          "pair_correct": 28,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.7777777777777778,
+          "gold_second_accuracy": 0.7777777777777778,
+          "pair_accuracy": 0.7777777777777778
+        },
+        "will": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 9,
+          "gold_second_correct": 9,
+          "pair_correct": 9,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5,
+          "gold_second_accuracy": 0.5,
+          "pair_accuracy": 0.5
+        },
+        "would": {
+          "n": 18,
+          "first_correct": 18,
+          "second_correct": 10,
+          "gold_second_correct": 10,
+          "pair_correct": 10,
+          "first_accuracy": 1.0,
+          "second_accuracy": 0.5555555555555556,
+          "gold_second_accuracy": 0.5555555555555556,
+          "pair_accuracy": 0.5555555555555556
+        }
+      }
+    }
+  }
+]

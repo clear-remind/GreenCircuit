@@ -1,0 +1,20 @@
+{
+  "experiment": "tag-question-full-vocab-v1",
+  "model": {
+    "gpt2_small_oasr_base_weights.pt": "0f44626c330ef0fb475ced0fae03bd48388f4b5d3d652af7720f1836b49ca3e0"
+  },
+  "data": "389b3353f88542cba305e2050a9e37785cb90b3dda0c24f359e7850aa0f7ff06",
+  "torch": "2.8.0+cu128",
+  "mode": "formal",
+  "device": "cuda:0",
+  "edge_budget": 8123,
+  "batch_size": 2,
+  "grad_accumulation": 16,
+  "eval_batch_size": 2,
+  "seed": 42,
+  "random_seed": 1729,
+  "epochs": 12,
+  "learning_rate": 0.05,
+  "temperature": 0.5,
+  "gate_noise": 0.25
+}
