@@ -23,6 +23,10 @@
     "runs/ioi_new_names/20261218-000519-090188/baseline_predictions.jsonl",
     "runs/ioi_new_names/20261218-000519-090188/direct_6_predictions.jsonl"
   ],
+  "ioi_py25": [
+    "runs/ioi_pythia/formal-d9477eef402f/test_full.json",
+    "runs/ioi_pythia/formal-d9477eef402f/test_direct.json"
+  ],
   "tag_gpt25": [
     "runs/tag_questions/formal-d4a30847a48f/test_full.json",
     "runs/tag_questions/formal-d4a30847a48f/test_trained.json"

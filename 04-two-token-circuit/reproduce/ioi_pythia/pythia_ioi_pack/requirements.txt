@@ -1,0 +1,11 @@
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.7.2
+pyarrow==22.0.0
+PyYAML>=6
+einops>=0.8.1
+safetensors>=0.4.3
+datasets==4.5.0
+transformer-lens==2.17.0
+transformers>=4.57,<4.58

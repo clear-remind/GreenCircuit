@@ -1,0 +1,23 @@
+{
+  "experiment": "pythia-160m-fullname-ioi-v1",
+  "model": {
+    "config.json": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f",
+    "model.safetensors": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+  },
+  "tokenizer": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "data": "df98d50dd39545801ce333baf2fbf15c2beb8d118ae4165124788c1329f2a9e5",
+  "torch": "2.8.0+cu128",
+  "mode": "formal",
+  "device": "cuda:0",
+  "seed": 42,
+  "edge_budget": 8087,
+  "batch_size": 2,
+  "grad_accumulation": 16,
+  "eval_batch_size": 2,
+  "learning_rate": 0.05,
+  "temperature": 0.5,
+  "gate_noise": 0.25,
+  "union_boost": 0.5,
+  "direct_epochs": 12,
+  "stage_epochs": 4
+}

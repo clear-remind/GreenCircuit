@@ -1,0 +1,42 @@
+{
+  "best_epoch": 11,
+  "metric": "pair_correct",
+  "validation": {
+    "n": 256,
+    "first_correct": 251,
+    "pair_correct": 250,
+    "gold_surname_correct": 255,
+    "first_accuracy": 0.98046875,
+    "pair_accuracy": 0.9765625,
+    "gold_surname_accuracy": 0.99609375,
+    "surname_given_correct_first": 0.9960159362549801,
+    "by_order": {
+      "recipient_first": {
+        "n": 128,
+        "first_correct": 125,
+        "pair_correct": 124,
+        "gold_surname_correct": 127,
+        "first_accuracy": 0.9765625,
+        "pair_accuracy": 0.96875,
+        "gold_surname_accuracy": 0.9921875,
+        "surname_given_correct_first": 0.992
+      },
+      "recipient_second": {
+        "n": 128,
+        "first_correct": 126,
+        "pair_correct": 126,
+        "gold_surname_correct": 128,
+        "first_accuracy": 0.984375,
+        "pair_accuracy": 0.984375,
+        "gold_surname_accuracy": 1.0,
+        "surname_given_correct_first": 1.0
+      }
+    },
+    "swap_pair_n": 128,
+    "swap_pair_both_correct": 123
+  },
+  "effective_edges": 8087,
+  "train_samples": 12288,
+  "optimizer_updates": 384,
+  "train_seconds": 517.0868191000045
+}

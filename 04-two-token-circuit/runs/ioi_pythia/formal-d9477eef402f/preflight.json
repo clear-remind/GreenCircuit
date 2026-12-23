@@ -1,0 +1,7 @@
+{
+  "all_open_max_diff": 0.0018024444580078125,
+  "causal_readout_max_diff": 0.00201416015625,
+  "connected_edges": 8087,
+  "nonzero_gate_gradients": 32333,
+  "hf_centered_logits_max_diff": 0.0013427734375
+}
