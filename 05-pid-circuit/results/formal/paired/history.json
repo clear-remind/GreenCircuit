@@ -1,0 +1,129 @@
+[
+  {
+    "epoch": 1,
+    "train_plants": 160,
+    "optimizer_updates": 40,
+    "paired_plants": 107,
+    "mean_objective_per_plant": 81.34588851928712,
+    "mean_positive_term": 71.69628295898437,
+    "mean_pair_term_on_paired_plants": 14.429316725686332,
+    "pair_ranking_fraction": 0.14018691588785046,
+    "backward_input_tokens": 973953,
+    "extra_no_grad_input_tokens": 780702,
+    "training_seconds": 617.7618695246056,
+    "peak_reserved_gib": 20.150390625,
+    "first_update_gradients_nonzero": 2701,
+    "validation": {
+      "n_cases": 8,
+      "n_generations": 8,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "pass_at_k": 0.0,
+      "k": 1,
+      "parsed": 7,
+      "canonical": 0,
+      "failure_reasons": {
+        "non_finite_response": 5,
+        "unsettled": 1,
+        "overshoot_limit": 2,
+        "steady_state_error_limit": 1,
+        "unparseable": 1
+      },
+      "by_plant_type": {
+        "first_order": {
+          "n_cases": 4,
+          "n_generations": 4,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "pass_at_k": 0.0,
+          "k": 1,
+          "parsed": 4,
+          "canonical": 0,
+          "failure_reasons": {
+            "non_finite_response": 3,
+            "unsettled": 1,
+            "overshoot_limit": 1,
+            "steady_state_error_limit": 1
+          }
+        },
+        "second_order": {
+          "n_cases": 4,
+          "n_generations": 4,
+          "passed": 0,
+          "pass_rate": 0.0,
+          "pass_at_k": 0.0,
+          "k": 1,
+          "parsed": 3,
+          "canonical": 0,
+          "failure_reasons": {
+            "overshoot_limit": 1,
+            "non_finite_response": 2,
+            "unparseable": 1
+          }
+        }
+      },
+      "seconds": 24.79744842555374
+    }
+  },
+  {
+    "epoch": 2,
+    "train_plants": 160,
+    "optimizer_updates": 40,
+    "paired_plants": 107,
+    "mean_objective_per_plant": 57.08552551269531,
+    "mean_positive_term": 46.54303894042969,
+    "mean_pair_term_on_paired_plants": 15.76446590245327,
+    "pair_ranking_fraction": 0.12149532710280374,
+    "backward_input_tokens": 973957,
+    "extra_no_grad_input_tokens": 780706,
+    "training_seconds": 617.8162446217611,
+    "peak_reserved_gib": 20.150390625,
+    "first_update_gradients_nonzero": 2701,
+    "validation": {
+      "n_cases": 8,
+      "n_generations": 8,
+      "passed": 3,
+      "pass_rate": 0.375,
+      "pass_at_k": 0.375,
+      "k": 1,
+      "parsed": 7,
+      "canonical": 7,
+      "failure_reasons": {
+        "steady_state_error_limit": 2,
+        "overshoot_limit": 3,
+        "unparseable": 1
+      },
+      "by_plant_type": {
+        "first_order": {
+          "n_cases": 4,
+          "n_generations": 4,
+          "passed": 1,
+          "pass_rate": 0.25,
+          "pass_at_k": 0.25,
+          "k": 1,
+          "parsed": 4,
+          "canonical": 4,
+          "failure_reasons": {
+            "steady_state_error_limit": 2,
+            "overshoot_limit": 2
+          }
+        },
+        "second_order": {
+          "n_cases": 4,
+          "n_generations": 4,
+          "passed": 2,
+          "pass_rate": 0.5,
+          "pass_at_k": 0.5,
+          "k": 1,
+          "parsed": 3,
+          "canonical": 3,
+          "failure_reasons": {
+            "overshoot_limit": 1,
+            "unparseable": 1
+          }
+        }
+      },
+      "seconds": 12.397468977607787
+    }
+  }
+]

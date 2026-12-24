@@ -1,0 +1,11 @@
+{
+  "paired": true,
+  "best_epoch": 1,
+  "edge_count": 2701,
+  "enabled_edges": 2431,
+  "best_validation": null,
+  "optimizer_updates": 40,
+  "backward_input_tokens": 973953,
+  "extra_no_grad_input_tokens": 780702,
+  "training_seconds": 618.9383602458984
+}

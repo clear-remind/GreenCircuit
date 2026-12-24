@@ -1,0 +1,10 @@
+{
+  "max_all_open_logit_difference": 0.0,
+  "edge_count": 2701,
+  "connected_edges": 2431,
+  "nonzero_edge_gradients": 2701,
+  "peak_reserved_gib": 20.1484375,
+  "seconds": 3.296915172599256,
+  "prompt_tokens": 3643,
+  "completion_tokens": 32
+}

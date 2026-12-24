@@ -1,0 +1,40 @@
+{
+  "original_8_passed": 0,
+  "other_32_passed": 3,
+  "total_40_passed": 3,
+  "parsed": 32,
+  "pass_rate": 0.075,
+  "by_plant_type": {
+    "first_order": {
+      "n_cases": 20,
+      "n_generations": 20,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "pass_at_k": 0.0,
+      "k": 1,
+      "parsed": 19,
+      "canonical": 7,
+      "failure_reasons": {
+        "non_finite_response": 15,
+        "overshoot_limit": 3,
+        "steady_state_error_limit": 2,
+        "unparseable": 1
+      }
+    },
+    "second_order": {
+      "n_cases": 20,
+      "n_generations": 20,
+      "passed": 3,
+      "pass_rate": 0.15,
+      "pass_at_k": 0.15,
+      "k": 1,
+      "parsed": 13,
+      "canonical": 5,
+      "failure_reasons": {
+        "overshoot_limit": 5,
+        "unparseable": 7,
+        "non_finite_response": 5
+      }
+    }
+  }
+}
