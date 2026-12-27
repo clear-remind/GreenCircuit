@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 510" width="1060" height="510">
+<rect width="1060" height="510" fill="#f6f9f8"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#173b39">
+<text x="26" y="40" font-size="25" font-weight="700">共享子图在三种批量下的推理开销</text>
+<text x="26" y="72" font-size="16" font-weight="400">A 轮  /  GPT-2 small  ·  双 token IOI  ·  RTX 4080 SUPER  ·  FP32  ·  数值越低越好</text>
+<rect x="26" y="95" width="16" height="16" rx="3" fill="#486685"/>
+<text x="49" y="109" font-size="16" font-weight="400">完整模型</text>
+<rect x="181" y="95" width="16" height="16" rx="3" fill="#d59148"/>
+<text x="204" y="109" font-size="16" font-weight="400">直接掩码</text>
+<rect x="336" y="95" width="16" height="16" rx="3" fill="#087968"/>
+<text x="359" y="109" font-size="16" font-weight="400">路由子图</text>
+<text x="26" y="152" font-size="19" font-weight="600">两步延迟中位数（毫秒 / 批）</text>
+<text x="26" y="215" font-size="16" font-weight="400">B = 1</text>
+<rect x="93" y="175" width="108.71511887012913" height="17" rx="3" fill="#486685"/>
+<text x="209.71511887012912" y="189" font-size="15" font-weight="400">28.37</text>
+<rect x="93" y="201" width="121.47870076459124" height="17" rx="3" fill="#d59148"/>
+<text x="222.47870076459122" y="215" font-size="15" font-weight="400">31.70</text>
+<rect x="93" y="227" width="95.74354988331733" height="17" rx="3" fill="#087968"/>
+<text x="196.7435498833173" y="241" font-size="15" font-weight="400">24.98</text>
+<text x="26" y="315" font-size="16" font-weight="400">B = 8</text>
+<rect x="93" y="275" width="117.0658943718216" height="17" rx="3" fill="#486685"/>
+<text x="218.0658943718216" y="289" font-size="15" font-weight="400">30.55</text>
+<rect x="93" y="301" width="132.67847073151592" height="17" rx="3" fill="#d59148"/>
+<text x="233.67847073151592" y="315" font-size="15" font-weight="400">34.62</text>
+<rect x="93" y="327" width="98.36886749557401" height="17" rx="3" fill="#087968"/>
+<text x="199.36886749557402" y="341" font-size="15" font-weight="400">25.67</text>
+<text x="26" y="415" font-size="16" font-weight="400">B = 32</text>
+<rect x="93" y="375" width="212.94875529532914" height="17" rx="3" fill="#486685"/>
+<text x="313.94875529532914" y="389" font-size="15" font-weight="400">55.57</text>
+<rect x="93" y="401" width="340.0" height="17" rx="3" fill="#d59148"/>
+<text x="441.0" y="415" font-size="15" font-weight="400">88.72</text>
+<rect x="93" y="427" width="161.58244525159063" height="17" rx="3" fill="#087968"/>
+<text x="262.5824452515906" y="441" font-size="15" font-weight="400">42.16</text>
+<text x="548" y="152" font-size="19" font-weight="600">单题板卡能耗（焦耳 / 题）</text>
+<text x="548" y="215" font-size="16" font-weight="400">B = 1</text>
+<rect x="615" y="175" width="300.1594986229878" height="17" rx="3" fill="#486685"/>
+<text x="923.1594986229878" y="189" font-size="15" font-weight="400">2.1824</text>
+<rect x="615" y="201" width="340.0" height="17" rx="3" fill="#d59148"/>
+<text x="963.0" y="215" font-size="15" font-weight="400">2.4721</text>
+<rect x="615" y="227" width="259.35840268097826" height="17" rx="3" fill="#087968"/>
+<text x="882.3584026809783" y="241" font-size="15" font-weight="400">1.8858</text>
+<text x="548" y="315" font-size="16" font-weight="400">B = 8</text>
+<rect x="615" y="275" width="82.59067218373033" height="17" rx="3" fill="#486685"/>
+<text x="705.5906721837304" y="289" font-size="15" font-weight="400">0.6005</text>
+<rect x="615" y="301" width="124.69202561263026" height="17" rx="3" fill="#d59148"/>
+<text x="747.6920256126302" y="315" font-size="15" font-weight="400">0.9066</text>
+<rect x="615" y="327" width="75.01583293023546" height="17" rx="3" fill="#087968"/>
+<text x="698.0158329302354" y="341" font-size="15" font-weight="400">0.5454</text>
+<text x="548" y="415" font-size="16" font-weight="400">B = 32</text>
+<rect x="615" y="375" width="61.0333577149379" height="17" rx="3" fill="#486685"/>
+<text x="684.0333577149379" y="389" font-size="15" font-weight="400">0.4438</text>
+<rect x="615" y="401" width="109.92963349323584" height="17" rx="3" fill="#d59148"/>
+<text x="732.9296334932359" y="415" font-size="15" font-weight="400">0.7993</text>
+<rect x="615" y="427" width="51.56764820740769" height="17" rx="3" fill="#087968"/>
+<text x="674.5676482074077" y="441" font-size="15" font-weight="400">0.3749</text>
+<text x="26" y="491" font-size="15" font-weight="400">B 表示批量大小。两种子图执行方式使用同一张掩码，256 题预测全部一致。</text>
+</g></svg>

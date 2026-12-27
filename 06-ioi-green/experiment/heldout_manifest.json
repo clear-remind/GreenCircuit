@@ -1,0 +1,116 @@
+{
+  "dataset": "GPT-2 Small v16 full-name IOI with unseen first names and surnames",
+  "n_rows": 256,
+  "n_pairs": 128,
+  "seed": 30721,
+  "sha256": "cadaab3e54fa825e9a1cb7a65e2672f6319ed63d190f1636fcb03a5e9a1f9f50",
+  "first_names": [
+    "Andrew",
+    "Brian",
+    "Charles",
+    "Daniel",
+    "Edward",
+    "Frank",
+    "Henry",
+    "Joseph",
+    "Barbara",
+    "Carol",
+    "Diane",
+    "Emily",
+    "Helen",
+    "Jennifer",
+    "Karen",
+    "Laura"
+  ],
+  "surnames": [
+    "Anderson",
+    "Bailey",
+    "Bennett",
+    "Brooks",
+    "Carter",
+    "Campbell",
+    "Collins",
+    "Cooper",
+    "Cox",
+    "Edwards",
+    "Evans",
+    "Fisher",
+    "Foster",
+    "Garcia",
+    "Gordon",
+    "Griffin",
+    "Henderson",
+    "Hughes",
+    "Jackson",
+    "Johnson",
+    "Jordan",
+    "Kennedy",
+    "Marshall",
+    "Mitchell",
+    "Morris",
+    "Murphy",
+    "Nelson",
+    "Parker",
+    "Perry",
+    "Peterson",
+    "Powell"
+  ],
+  "old_v16_rows_audited": {
+    "train": 4128,
+    "validation": 1040,
+    "test": 1040
+  },
+  "overlap_with_v16_name_vocabulary": 0,
+  "target_tokens_per_row": 2,
+  "model_based_item_screening": false,
+  "n_rows_by_setting_and_order": [
+    {
+      "place": "office",
+      "item": "letter",
+      "recipient_first": false,
+      "n_rows": 32
+    },
+    {
+      "place": "office",
+      "item": "letter",
+      "recipient_first": true,
+      "n_rows": 32
+    },
+    {
+      "place": "park",
+      "item": "book",
+      "recipient_first": false,
+      "n_rows": 32
+    },
+    {
+      "place": "park",
+      "item": "book",
+      "recipient_first": true,
+      "n_rows": 32
+    },
+    {
+      "place": "school",
+      "item": "pencil",
+      "recipient_first": false,
+      "n_rows": 32
+    },
+    {
+      "place": "school",
+      "item": "pencil",
+      "recipient_first": true,
+      "n_rows": 32
+    },
+    {
+      "place": "store",
+      "item": "drink",
+      "recipient_first": false,
+      "n_rows": 32
+    },
+    {
+      "place": "store",
+      "item": "drink",
+      "recipient_first": true,
+      "n_rows": 32
+    }
+  ]
+}

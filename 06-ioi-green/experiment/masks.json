@@ -1,0 +1,36 @@
+{
+  "masks": [
+    {
+      "id": "direct_25",
+      "label": "25% 直训",
+      "file": "masks/direct_25_8123.npy",
+      "edge_count": 8123,
+      "sha256": "edc42e942328915afb1d993a668b4e320422322f361095035044cefafa9c2183",
+      "run_id": "formal-b50af6c7ebf5"
+    },
+    {
+      "id": "direct_12_5",
+      "label": "12.5% 直训",
+      "file": "masks/direct_12_5_4061.npy",
+      "edge_count": 4061,
+      "sha256": "a4c72cc45c0aa74b80fd8eb8c882059ae863c72199fad5e639cc90eee5a9f4a0",
+      "run_id": "formal-7b3ffe54e857"
+    },
+    {
+      "id": "direct_6",
+      "label": "6% 直训",
+      "file": "masks/direct_6_1949.npy",
+      "edge_count": 1949,
+      "sha256": "5ebf26d011028984c61b1eda95cb7b165e30c02ba3c7467c3207b13d0fe39da3",
+      "run_id": "formal-c00c58a4237b"
+    }
+  ],
+  "model": "GPT-2 Small",
+  "v16_source_sha256": "cc5465e338454e2c884a878c10037ca48de1de22f70b2e0240e25d4d9f48806d",
+  "edge_count": 32491,
+  "reference_checkpoint": {
+    "model_file": "model.safetensors",
+    "model_bytes": 548105171,
+    "model_config_sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4"
+  }
+}
